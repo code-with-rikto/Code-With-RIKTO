@@ -1,93 +1,46 @@
-# CODE WITH RIKTO
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:00c6ff&height=200&section=header&text=CODE%20WITH%20RIKTO&fontSize=48&fontColor=ffffff&fontAlignY=38" width="100%" alt="CODE WITH RIKTO" />
+</p>
 
-### Developer | Web Development | Technology Enthusiast
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=00C6FF&center=true&vCenter=true&width=520&lines=Web+Developer;Learning+Python+%26+Django;Cybersecurity+Enthusiast;Code.+Learn.+Build.+Repeat." alt="Typing introduction" />
+</p>
 
-Building ideas into meaningful digital experiences.
+## 👨‍💻 About Me
 
-I'm a developer from Bangladesh passionate about programming, web development, software engineering, and cybersecurity.
+I'm a developer from **Bangladesh**, turning ideas into practical web experiences.
 
-I believe in continuous learning, writing clean code, and turning creative ideas into practical solutions.
+- 🌱 Learning **Python, Django** and backend development
+- 🔐 Exploring **cybersecurity** fundamentals
+- 🎯 Goal: build full-stack apps and contribute to open source
 
----
+## 🛠️ Tech Stack
 
-## ABOUT ME
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,django,php,threejs,git,github,vscode&perline=5" alt="HTML, CSS, JavaScript, Python, Django, PHP, Three.js, Git, GitHub, VS Code" />
+</p>
 
-- Based in Bangladesh
-- Interested in Web Development and Software Development
-- Currently learning Python and Django
-- Exploring JavaScript and Backend Development
-- Interested in Cybersecurity
-- Building practical projects to improve my skills
-- Always learning something new
+## 🚀 Currently Building
 
----
+| Project | What it is |
+| --- | --- |
+| 🌌 **Mr. RIKTO** | My developer portfolio: skills, projects and journey |
+| 📘 **RAW IELTS** | IELTS learning and practice platform for all levels |
 
-## TECH STACK
+## 📊 GitHub Stats
 
-### Programming Languages
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=code-with-rikto&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
 
+## 🤝 Connect
 
+<p align="center">
+  <a href="https://github.com/code-with-rikto">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
 
-
-\
-
-
-### Frameworks & Backend
-
-\
-
-
-### Database
-
-
-
-### Tools & Platforms
-
-
-\
-
-
----
-
-## CURRENTLY WORKING ON
-
-### Mr. RIKTO
-
-A personal developer portfolio focused on showcasing my skills, projects, and development journey.
-
-### RAW IELTS
-
-An IELTS learning and practice platform designed for learners at different proficiency levels.
-
----
-
-## GITHUB STATISTICS
-
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=code-with-rikto&show_icons=true&hide_border=true&rank_icon=github&theme=transparent](https://github-readme-stats.vercel.app/api?username=code-with-rikto\&show_icons=true\&hide_border=true\&rank_icon=github\&theme=transparent)" width="49%" alt="GitHub Statistics" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=code-with-rikto&layout=compact&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=code-with-rikto\&layout=compact\&hide_border=true\&theme=transparent)" width="49%" alt="Top Languages" /> \</p>
-
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=code-with-rikto&hide_border=true&theme=transparent](https://streak-stats.demolab.com?user=code-with-rikto\&hide_border=true\&theme=transparent)" width="70%" alt="GitHub Contribution Streak" /> \</p>
-
----
-
-## CURRENT GOALS
-
-- Strengthen programming fundamentals
-- Build full-stack web applications
-- Improve problem-solving skills
-- Learn backend development
-- Explore cybersecurity fundamentals
-- Contribute to open-source projects
-
----
-
-## CONNECT
-
-\<p align="left">   \<a href="[https://github.com/code-with-rikto](https://github.com/code-with-rikto)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a> \</p>
-
----
-
-\<p align="center">
-&#x20; \<strong>CODE WITH RIKTO\</strong>
-&#x20; \<br/>
-&#x20; \<sub>Code. Learn. Build. Repeat.\</sub>
-\</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,50:302b63,100:0f0c29&height=100&section=footer" width="100%" alt="" />
+</p>

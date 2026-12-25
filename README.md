@@ -12,14 +12,25 @@
 
 ## 👨‍💻 About Me
 
-```python
-class Rikto:
-    location = "Bangladesh 🇧🇩"
-    role     = "Web Developer"
-    learning = ["Python", "Django", "Backend"]
-    interest = "Cybersecurity"
-    motto    = "Code. Learn. Build. Repeat."
-```
+<table>
+  <tr>
+    <td width="35%" align="center">
+      <img src="me.jpg" width="100%" alt="Rikto" />
+    </td>
+    <td width="65%">
+      <h3>Hi there, I'm Rikto 👋</h3>
+      <p>A web developer from <b>Bangladesh</b>, turning creative ideas into practical digital experiences.</p>
+      <p>
+        💻 Building websites and web applications<br />
+        🌱 Learning <b>Python, Django</b> and backend development<br />
+        🔐 Exploring <b>cybersecurity</b> fundamentals<br />
+        🎯 Goal: become a skilled full-stack developer<br />
+        🤝 Looking forward to contributing to open source
+      </p>
+      <p><i>"Code. Learn. Build. Repeat."</i></p>
+    </td>
+  </tr>
+</table>
 
 ## 🛠️ Tech Stack
 

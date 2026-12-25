@@ -24,54 +24,19 @@ class Rikto:
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,django,php,mysql,threejs,git,github,vscode&perline=5" alt="HTML, CSS, JavaScript, Python, Django, PHP, MySQL, Three.js, Git, GitHub, VS Code" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,django,php,mysql,threejs,git,github,vscode&perline=6" alt="Tech stack" />
 </p>
 
 ## 🚀 Projects
 
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <img src="projects/velmora.png" width="100%" alt="VELMORA" /><br />
-      <b>VELMORA</b><br />
-      E-commerce website<br />
-      <sub>HTML · CSS · JavaScript</sub>
-    </td>
-    <td align="center" width="50%">
-      <img src="projects/trail-and-tale.png" width="100%" alt="TRAIL &amp; TALE" /><br />
-      <b>TRAIL &amp; TALE</b><br />
-      Multi-author blog platform<br />
-      <sub>PHP · MySQL</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <img src="projects/weather-app.png" width="100%" alt="Weather App" /><br />
-      <b>Weather App</b><br />
-      Weather and climate application<br />
-      <sub>JavaScript · API</sub>
-    </td>
-    <td align="center" width="50%">
-      <img src="projects/code-with-rikto.png" width="100%" alt="CODE WITH RIKTO" /><br />
-      <b>CODE WITH RIKTO</b><br />
-      A home for my coding work and learning<br />
-      <sub>HTML · CSS · JavaScript</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <img src="projects/mr-rikto.png" width="100%" alt="Mr. RIKTO" /><br />
-      <b>Mr. RIKTO</b><br />
-      Personal portfolio<br />
-      <sub>HTML · GSAP · EmailJS</sub>
-    </td>
-    <td align="center" width="50%">
-      <b>📘 RAW IELTS</b><br />
-      IELTS learning and practice platform<br />
-      <sub>Work in progress</sub>
-    </td>
-  </tr>
-</table>
+| Project | About | Tech |
+| --- | --- | --- |
+| 🛒 **VELMORA** | E-commerce website | HTML, CSS, JavaScript |
+| ✍️ **TRAIL & TALE** | Multi-author blog platform | PHP, MySQL |
+| 🌦️ **Weather App** | Weather and climate application | JavaScript, API |
+| 💻 **CODE WITH RIKTO** | A home for my coding work and learning | HTML, CSS, JavaScript |
+| 🌌 **Mr. RIKTO** | Personal portfolio | HTML, GSAP, EmailJS |
+| 📘 **RAW IELTS** | IELTS learning and practice platform | Work in progress |
 
 ## 📊 GitHub Stats
 
@@ -79,24 +44,11 @@ class Rikto:
   <img src="https://streak-stats.demolab.com?user=code-with-rikto&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
-## 🐍 Contribution Snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/code-with-rikto/Code-With-RIKTO/output/snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/code-with-rikto/Code-With-RIKTO/output/snake.svg" width="100%" alt="Snake eating my contributions" />
-  </picture>
-</p>
-
 ## 🤝 Connect
 
 <p align="center">
-  <a href="https://github.com/code-with-rikto">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://www.facebook.com/profile.php?id=61592520999885">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
-  </a>
+  <a href="https://github.com/code-with-rikto"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.facebook.com/profile.php?id=61592520999885"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
 </p>
 
 <p align="center">

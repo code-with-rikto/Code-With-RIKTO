@@ -15,7 +15,7 @@
 <table>
   <tr>
     <td width="35%" align="center">
-      <img src="me.jpg" width="100%" alt="Rikto" />
+      <img src="formal_rikto.png" width="100%" alt="Rikto" />
     </td>
     <td width="65%">
       <h3>Hi there, I'm Rikto 👋</h3>
